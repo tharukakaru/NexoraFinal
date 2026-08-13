@@ -1,0 +1,53 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Development
+.venv
+venv
+env
+node_modules
+.env.local
+.env.*.local
+
+# Flutter
+.dart_tool
+.flutter
+build
+dist
+pubspec.lock
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Platform specific
+android
+ios
+linux
+macos
+windows
+
+# Tests
+test
+*.test.js
+
+# Logs
+logs
+*.log
+npm-debug.log
+
+# Admin tools
+admin_tools
+
+# Firebase local emulator
+.firebase
+firebase-debug.log
+
+# Assets (optional - if they're too large)
+# assets/videos

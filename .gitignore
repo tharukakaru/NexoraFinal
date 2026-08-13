@@ -1,0 +1,19 @@
+# Secrets — never commit
+backend/.env
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# Python
+backend/venv/
+backend/__pycache__/
+admin_tools/.venv/
+admin_tools/__pycache__/
+
+# Cloud Functions (Node/TypeScript)
+functions/node_modules/
+functions/lib/

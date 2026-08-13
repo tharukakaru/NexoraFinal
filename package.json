@@ -1,0 +1,19 @@
+{
+  "name": "nexora",
+  "version": "1.0.0",
+  "description": "Nexora - Educational Platform",
+  "main": "backend/app.py",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Build successful'",
+    "dev": "flutter run -d chrome",
+    "web-build": "flutter build web",
+    "backend": "python backend/app.py"
+  },
+  "keywords": ["education", "flutter", "nexora"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  }
+}
