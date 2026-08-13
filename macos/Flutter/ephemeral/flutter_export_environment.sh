@@ -1,8 +1,8 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=C:\flutter"
-export "FLUTTER_APPLICATION_PATH=C:\Users\USER\Downloads\NeuroMathix_Final-"
-export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=C:\Users\USER\Downloads\NeuroMathix_Final-\macos\Flutter\ephemeral\Packages\.packages\FlutterFramework"
+export "FLUTTER_ROOT=C:\src\flutter"
+export "FLUTTER_APPLICATION_PATH=C:\Users\THARUKA KARUNARATHNE\Nexora-Fixed"
+export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=C:\Users\THARUKA KARUNARATHNE\Nexora-Fixed\macos\Flutter\ephemeral\Packages\.packages\FlutterFramework"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
 export "FLUTTER_BUILD_DIR=build"
 export "FLUTTER_BUILD_NAME=1.0.0"
