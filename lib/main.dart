@@ -25,15 +25,13 @@ import 'widgets/student_app_shell.dart';
 import 'pages/upload_material_page.dart';
 import 'theme/app_theme.dart';
 
+// ✨ NEW: Flag to enable/disable public access (set to true for public)
+const bool ENABLE_PUBLIC_ACCESS = true;
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   runApp(
-    // ProviderScope (Riverpod) wraps everything because the quiz/session
-    // screen (lib/pages/learning_session_screen.dart) is Riverpod-based.
-    // ChangeNotifierProvider (the `provider` package) is nested inside it
-    // for the rest of the app's existing state management — both packages
-    // coexist fine.
     ProviderScope(
       child: ChangeNotifierProvider(
         create: (_) => AppAuthProvider(),
@@ -62,7 +60,9 @@ class MyApp extends StatelessWidget {
           },
         ),
       ),
-      home: const SplashGate(),
+      home: ENABLE_PUBLIC_ACCESS 
+        ? const StudentDashboardPage(studentId: 'demo-user')  // ✨ Skip login, show dashboard directly
+        : const SplashGate(),  // Original flow with login
       routes: {
         '/landing':   (_) => const LandingPage(),
         '/login':     (_) => LoginPage(),
