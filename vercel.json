@@ -2,10 +2,10 @@
   "version": 2,
   "buildCommand": "npm run build",
   "outputDirectory": "frontend/web",
-  "framework": "flutter",
+  "framework": null,
   "env": {
-    "FLASK_APP": "backend/app.py",
-    "FLASK_ENV": "production"
+    "FLASK_ENV": "production",
+    "PYTHON_VERSION": "3.9"
   },
   "rewrites": [
     {
@@ -15,17 +15,6 @@
     {
       "source": "/:path*",
       "destination": "/frontend/web/index.html"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/:path*",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600"
-        }
-      ]
     }
   ]
 }
